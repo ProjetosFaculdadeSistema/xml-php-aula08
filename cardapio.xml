@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cardapio>
+    <item>
+        <codigo>01</codigo>
+        <nome>Frango Grelhado</nome>
+        <descricao>Frango grelhado com arroz e salada</descricao>
+        <valor>35.90</valor>
+    </item>
+    <item>
+        <codigo>02</codigo>
+        <nome>Macarrao Bolonhesa</nome>
+        <descricao>Macarrao ao molho bolonhesa com queijo parmesao</descricao>
+        <valor>28.50</valor>
+    </item>
+    <item>
+        <codigo>03</codigo>
+        <nome>Peixe Assado</nome>
+        <descricao>Peixe assado com legumes e arroz integral</descricao>
+        <valor>42.00</valor>
+    </item>
+</cardapio>
